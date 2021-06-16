@@ -29,6 +29,12 @@
 |6|Expressing gratitude|dc motor|gear|cam|
 |7|Surfing on waves of ocean|pulley mechanism|screw lead mechanism|dc motor|
 |8|Unicorn flying|pulley mechanism|
-[Model 1]
+
+# Design 1
+![ABF3494B-61CC-4D3B-805C-D260E5FD353F](https://user-images.githubusercontent.com/84087388/122245251-32327e00-cee3-11eb-9037-591d388a5880.jpg)
+
+# Design 2
 ![F285590E-F165-4BD6-9A0D-9F19301D8A6C (2)](https://user-images.githubusercontent.com/84087388/122241923-8d16a600-cee0-11eb-8f12-d0e4fbb3a389.jpg)
 
+# Design 3
+![WhatsApp Image 2021-06-16 at 8 49 49 PM](https://user-images.githubusercontent.com/84087388/122247112-c0f3ca80-cee4-11eb-8e19-6eb49c399557.jpeg)
