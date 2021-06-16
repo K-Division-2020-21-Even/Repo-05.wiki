@@ -4,7 +4,7 @@
 |-----|---------|-------|----------------------------|
 |1|Machine Should be fixed or portable?|The machine should be portable|Objective|
 |2|what is the dimension of the machine?|Dimension:2ft*2ft|Constrain|
-|3|What should be the maximum weight of machine ?|Approximately 2kg|Constrain|
+|3|What should be the maximum weight of machine ?|Approximately 5kg|Constrain|
 |4|Should the machine be automatic or manual?|The machine is semiautomatic|Objective|
 |5|What should be the estimated cost?|Within Rs.3000|Constrain|
 |6|Should the machine be user friendly?|Yes|Objective|
@@ -21,7 +21,7 @@
 Design a model which is portable and made of wood and to see that it should be semiautomatic, whose designs and makings should be attractive,beautiful. And to see that it should be children safe.
 ## Identifying the clients constrains we identified the problem defination of the model as following-
 ### problem definition version 1.2:
-Design a model which is made of approximately 8 t0 10 pieces of wood,whose dimension is about 2ft*2ft and weight should be nearly equal to 2 kg and the price should increase 3000
+Design a model which is made of approximately 8 t0 10 pieces of wood,whose dimension is about 2ft*2ft and weight should be nearly equal to 5 kg and the price should increase 3000
 ##  Identifying the clients functions we identified the problem defination of the model as following-
 ### problem definition version 1.3:
 Design a model which is semiautomatic and to work until we stop operating it
