@@ -16,7 +16,7 @@
 |12|For how long it should work|Until we stop operating|Function|
 ## Identifying the clients objectives we identified the problem defination of the model as following-
 ### problem definition version 1.1:
-Design a model which is portable and made of wood and to see that it should be semiautomatic, whose designs and makings should be attractive,beautiful. And to see that it should be children safe.
+Design a model which is portable and to see that it should be semiautomatic, whose designs and makings should be attractive,beautiful. And to see that it should be children safe.
 ## Identifying the clients constrains we identified the problem defination of the model as following-
 ### problem definition version 1.2:
 Design a model whose dimension is about 2ft*2ft and weight should be nearly equal to 5 kg and the price should increase 3000
