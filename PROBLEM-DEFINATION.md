@@ -19,7 +19,7 @@
 Design a model which is portable and to see that it should be semiautomatic, whose designs and makings should be attractive,beautiful. And to see that it should be children safe.
 ## Identifying the clients constrains we identified the problem defination of the model as following-
 ### problem definition version 1.2:
-Design a model whose dimension is about 2ft*2ft and weight should be nearly equal to 5 kg and the price should increase 3000
+Design a model whose dimension is about 2ft*2ft and weight should be nearly equal to 5 kg and the price should not increase 3000
 ##  Identifying the clients functions we identified the problem defination of the model as following-
 ### problem definition version 1.3:
 Design a model which is semiautomatic and to work according to my instruction
