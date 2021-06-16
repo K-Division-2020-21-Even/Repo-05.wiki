@@ -21,13 +21,13 @@
 # MORPHOLOGICAL CHART
 |SR NO.|SUB FUNCTIONS|MEANS 1|MEANS 2|MEANS 3|MEANS 4|
 |------|-------------|-------|-------|-------|-------|   
-|1|Object rotating|dc motor|ratchets|gear|wheels|
-|2|Music playing|proximity sensor|infrared sensor|
-|3|Showing the birthday wishes|Gear|dc motor|cam|
+|1|Object rotating|dc motor![](https://sc04.alicdn.com/kf/HLB1.nnyTmzqK1RjSZFLq6An2XXaf.jpg)|ratchets![](https://cdn2.louis.de/dynamic/articles/o_resize,w_1800,h_1800,m_limit,c_fff/4c.32.7b.60350001910INET0115.JPG)|gear![](https://media.istockphoto.com/photos/three-gears-with-red-gear-picture-id870137352)|wheels![](https://images-na.ssl-images-amazon.com/images/I/51Ogz1%2B0JXL._SL1024_.jpg)|
+|2|Music playing|proximity sensor![](https://www.ato.com/content/images/thumbs/0000922_proximity-sensor-inductive-m18-3-wire-120v_550.jpeg)|infrared sensor|
+|3|Showing the birthday wishes|Gear|dc motor|cam![](https://upload.wikimedia.org/wikipedia/commons/4/41/Nockenwelle_ani.gif)|
 |4|object showing motion|dc motor|gear|cam|
 |5|Dancing of the object|gear|cam|
 |6|Expressing gratitude|dc motor|gear|cam|
-|7|Surfing on waves of ocean|pulley mechanism|screw lead mechanism|dc motor|
+|7|Surfing on waves of ocean|pulley mechanism![](https://technologystudent.com/gears1/pully11a.gif)|screw lead mechanism![](https://www.thomsonlinear.com/ds_images/ds_images/document_format/traditional_assembly_w_identifiers.jpg)|dc motor|
 |8|Unicorn flying|pulley mechanism|
 
 # Design 1
