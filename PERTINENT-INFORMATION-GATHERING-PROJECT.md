@@ -12,4 +12,17 @@ A similar Download the plans here for single The Automata robot Blog is pleased 
 An automaton (plural: automata or automatons) is a self-operating machine, or a machine or control mechanism designed to follow automatically a predetermined sequence of operations, or respond to predetermined instructions.
 Some automata, such as bellstrikers in mechanical clocks, are designed to give the illusion to the casual observer that they are operating under their own power.
 Our wooden clock is made of many layers of Baltic birch, wood stained, acrylic painted and covered natural bee wax.Handcrafted galvanized brass screws are used in the clock.
-### 
+### Advantages and disadvantages of Automata
+Advantages
+* Automation has increased industrial productivity and has led to faster production of goods.
+* It has improved the quality and consistency of products. Products have become better and free from any manufacturing defects.
+* It has reduced labor expenditure and has improved the consistency of production processes.
+* It has reduced operational cycle times, improved accuracy and consistency in operations where monotonous and hard physical labour is required.
+* Automated Robotics have replaced humans in dangerous working environments such as nuclear plants, corrosive environments, and hazardous material handling.
+* It has reduced human labour in monotonous jobs does it has freed up labour which can then work in supervising and maintenance positions for the automated systems.
+
+Disadvantages
+* Disadvantages of automation occur due to the failure of automated systems which can lead to security threats and vulnerability from cyber-attacks which lead to the breakdown of systems. The system multiplies errors if not stopped.
+* Automation incurs high development and maintenance costs. It is also expensive to incorporate robotics and automated systems in existing frameworks.
+* Automation has the potential to displace workers from jobs (Gomez & Paradells, 2010).
+* Automated systems lack full autonomous control, and fail to take complex logical decisions outside of their programming.
