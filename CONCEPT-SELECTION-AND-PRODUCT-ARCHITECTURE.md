@@ -6,13 +6,14 @@
 |TRANSPORT SPECIALITY|7/10|
 |PARTS THAT WE USE|5/10|
 # PUGH CHART
-|DESIGN OBJECTIVE|WEIGHTS|DESIGN:1|DESIGN:2|DESIGN:3|DESIGN:4|
-|----------------|-------|--------|--------|--------|--------|
-|PROTECTION|8|(+)|(-)|DATUM|(+)|(-)|
-|PRISE|6|(+)|DATUM|(-)|(+)|
-|TRANSPORT SPECIALITY|7|(-)|DATUM|(+)|(-)|
-|PARTS THAT WE USE|5|(+)|DATUM|(+)|(-)|
-|SCORE(+)|||29|0|12|
-|SCORE(-)|||30|0|16|
-TOTAL|||28|-4|0|12|
+|OBJECTIVE|WEIGHTAGE|DESIGN:1|DESIGN:2|DESIGN:3|
+|----------------|-------|--------|--------|--------|
+|SAFTY|9|(-)|(++)|(+)|
+|EASE OF USE|5|(+)|(++)|(-)|
+|PORTABILITY|7|(++)|0|(+)|(-)|
+|USE OF STANDARD PARTS|3|(-)|(+)|(+)
+|COST|1|(++)|(++)|(-)|
+|SCORE(+)||13|18|12|
+|SCORE(-)||-12|0|-13|
+TOTAL||1|18|-1|
 
