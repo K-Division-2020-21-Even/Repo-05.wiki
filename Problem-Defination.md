@@ -15,7 +15,10 @@
 |11|what would be the main benefit of model?|illusions and attracting models|Objective|
 |12|should the project be child safe?|yes|objective|
 |13|Whether it should be wall hanging or just placing on a flat surface|Placed on flat surface|Objective|
-## By identifying the clients objectives,functions,constrains we identified the problem defination of the model as following-
-### problem definition:
-Design a model which is portable and made of wood , whose dimension is given by 2ft*2ft and whose weight should exceed 2 kilograms, to see that the cost of the model should not exceed Rs.3000 and also that it should be semiautomatic whose designs and makings should be attractive,beautiful.And to see that it should be children safe.
+## Identifying the clients objective we identified the problem defination of the model as following-
+### problem definition version 1.1:
+Design a model which is portable and made of wood and to see that it should be semiautomatic, whose designs and makings should be attractive,beautiful. And to see that it should be children safe.
+## Identifying the clients constrains we identified the problem defination of the model as following-
+### problem definition version 1.2:
+Design a model which is made of wood whose dimension is about 2ft*2ft and weight should be nearly equal to 2 kg and the price should increase 3000
 
