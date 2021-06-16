@@ -12,3 +12,4 @@ A similar Download the plans here for single The Automata robot Blog is pleased 
 An automaton (plural: automata or automatons) is a self-operating machine, or a machine or control mechanism designed to follow automatically a predetermined sequence of operations, or respond to predetermined instructions.
 Some automata, such as bellstrikers in mechanical clocks, are designed to give the illusion to the casual observer that they are operating under their own power.
 Our wooden clock is made of many layers of Baltic birch, wood stained, acrylic painted and covered natural bee wax.Handcrafted galvanized brass screws are used in the clock.
+### 
