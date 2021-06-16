@@ -27,6 +27,6 @@
 |4|object showing motion|dc motor|gear|cam|
 |5|Dancing of the object|gear|cam|
 |6|Expressing gratitude|dc motor|gear|cam|
-|7|Surfing on waves of ocean|buzzer|fully mechanism|battery|dc motor|
-|8|Unicorn flying|fully mechanism|
+|7|Surfing on waves of ocean|pulley mechanism|screw lead mechanism|dc motor|
+|8|Unicorn flying|pulley mechanism|
 
