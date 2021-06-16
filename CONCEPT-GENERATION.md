@@ -6,16 +6,15 @@
 |3|Showing the birthday wishes
 |4|object showing motion
 |5|Dancing of the object
-|6|Expressing gratitude
-|7|Surfing on waves of ocean
-|8|Unicorn flying
+|6|Surfing on waves of ocean
+|7|Unicorn flying
 # FUNCTION TREE
 ## Surfing Automata  
 |Motion|Indication|
 |------|----------|
 |Object rotating|Music playing
 |Object showing motion|Birthday wishes|
-|Dancing of the object|Expressing gratitude|
+|Dancing of the object
 |Surfing on waves of ocean|
 |Unicorn dash|   
 # Establishing the means
