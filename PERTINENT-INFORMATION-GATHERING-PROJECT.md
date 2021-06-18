@@ -21,7 +21,7 @@ Advantages
 * Automated Robotics have replaced humans in dangerous working environments such as nuclear plants, corrosive environments, and hazardous material handling.
 * It has reduced human labour in monotonous jobs does it has freed up labour which can then work in supervising and maintenance positions for the automated systems.
 
-Disadvantages
+### Disadvantages
 * Disadvantages of automation occur due to the failure of automated systems which can lead to security threats and vulnerability from cyber-attacks which lead to the breakdown of systems. The system multiplies errors if not stopped.
 * Automation incurs high development and maintenance costs. It is also expensive to incorporate robotics and automated systems in existing frameworks.
 * Automation has the potential to displace workers from jobs (Gomez & Paradells, 2010).
