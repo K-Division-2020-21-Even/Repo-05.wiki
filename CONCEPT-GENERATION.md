@@ -31,10 +31,10 @@
 |8|Unicorn flying|![](https://camo.githubusercontent.com/136cffc5f4452af6e2f31f85e3a11f1401dfe4685fcda8cf576918b448fe78db/68747470733a2f2f746563686e6f6c6f677973747564656e742e636f6d2f6765617273312f70756c6c793131612e676966)pulley mechanism|
 
 # Design 1
-![ABF3494B-61CC-4D3B-805C-D260E5FD353F](https://user-images.githubusercontent.com/84087388/122245251-32327e00-cee3-11eb-9037-591d388a5880.jpg)
+![WhatsApp Image 2021-07-02 at 10 34 23 PM](https://user-images.githubusercontent.com/84087388/124355022-bb102000-dc2c-11eb-8c86-f1fdcdafe92f.jpeg)
 
 # Design 2
-![F285590E-F165-4BD6-9A0D-9F19301D8A6C (2)](https://user-images.githubusercontent.com/84087388/122241923-8d16a600-cee0-11eb-8f12-d0e4fbb3a389.jpg)
+![SmartSelect_20210703-185039_OneDrive](https://user-images.githubusercontent.com/84087388/124355623-c284f880-dc2f-11eb-8e90-b2b63148c961.jpg)
 
 # Design 3
-![WhatsApp Image 2021-06-16 at 8 49 49 PM](https://user-images.githubusercontent.com/84087388/122247112-c0f3ca80-cee4-11eb-8e19-6eb49c399557.jpeg)
+![WhatsApp Image 2021-07-02 at 10 34 03 PM](https://user-images.githubusercontent.com/84087388/124354963-6a98c280-dc2c-11eb-8930-83da62a45b9f.jpeg)
