@@ -14,8 +14,8 @@
 |10|should the project be child safe?|yes|objective|
 |11|Whether it should be wall hanging or just placing on a flat surface|Placed on flat surface|Objective|
 |12|For how long it should work|Until we stop operating|Function|
-|13|Artificial Stationary Wave Machine Which Operats With Less Than 280KW Of ENERGY PER HOUR|Constrain|
-|14|unit surf pool must be between 12-15cm(LENGTH)|constrain|
+|13|Artificial Stationary Wave Machine Which Operats With Less Than |280KW Of ENERGY PER HOUR|Constrain|
+|14|unit surf pool must be between |12-15cm(LENGTH)|constrain|
 ## Identifying the clients objectives we identified the problem defination of the model as following-
 ### problem definition version 1.1:
 Design a model which is portable and to see that it should be semiautomatic, whose designs and makings should be attractive,beautiful. And to see that it should be children safe.
