@@ -7,7 +7,7 @@
 |4|object showing motion
 |5|Dancing of the object
 |6|Surfing on waves of ocean
-|7|Unicorn flying
+|7|High and 
 # FUNCTION TREE
 ## Surfing Automata  
 |Motion|Indication|
